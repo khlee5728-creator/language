@@ -58,6 +58,13 @@
     .reveal table.ed-table.fmat td { font-size: 19px; color: var(--ed-ink); padding: 9px 0; }
     .reveal table.ed-table.fmat td.c { font-size: 25px; line-height: 1.1; color: var(--ed-muted); }
     .reveal table.ed-table.fmat td.chg { color: var(--ed-accent); font-weight: 700; }
+    /* 26번: 모음 자질 표(교재 Table 6.5). 20번 행렬과 같은 문법이고, 열이 12개라 촘촘하게 놓는다 */
+    .reveal table.ed-table.fmat.vow th:first-child, .reveal table.ed-table.fmat.vow td:first-child { width: 16%; }
+    .reveal table.ed-table.fmat.vow th.c { font-size: 21px; padding-bottom: 6px; }
+    .reveal table.ed-table.fmat.vow td { font-size: 17px; padding: 3px 0; }
+    .reveal table.ed-table.fmat.vow td.c { font-size: 21px; }
+    .reveal table.ed-table.fmat.vow td.p { color: var(--ed-ink); }
+    .reveal table.ed-table.fmat.vow td.chg { color: var(--ed-accent); }
     /* 15번: b_t 열두 단어(모음 음소 찾기) */
     .bt { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 14px; margin: 6px 0 4px; }
     .bt span { border-top: 1px solid var(--ed-line); padding: 6px 0 8px; font: italic 400 17px 'Lora'; color: var(--ed-ink); }
@@ -111,10 +118,10 @@
   ✓   Distinctive Features of Phonemes .......... p.227 → slide 19
   ✓   Feature Values ............................ p.228 → slide 20
   ✓   Nondistinctive Features ................... p.229 → slide 21
-  ✓   Phonemic Patterns May Vary across Languages p.230 → slides 22–23 (Thai aspiration · Korean vowel length)
+  ✓   Phonemic Patterns May Vary across Languages p.230 → slides 22–23 (Thai aspiration · length, ASL)
   ✓   Natural Classes of Speech Sounds .......... p.231 → slides 24–25 (Table 6.4)
   ✓   Feature Specifications for American English
-      Consonants and Vowels ..................... p.232 → slide 26
+      Consonants and Vowels ..................... p.232 → slide 26 (Table 6.5)
 -->
 <div class="reveal">
 <div class="slides">
@@ -592,7 +599,7 @@
   </aside>
 </section>
 
-<!-- ══ 22 · Phonemic Patterns May Vary across Languages ══ -->
+<!-- ══ 22 · Phonemic Patterns May Vary across Languages · Thai aspiration ══ -->
 <section data-kicker="CH.6 P.230" data-path="Phonemes: The Phonological Units of Language">
   <h2 style="font-size:36px;">Phonemic Patterns May Vary across Languages</h2>
   <div class="cols">
@@ -606,30 +613,32 @@
           <span>[tam] "to pound"</span><span>[tʰam] "to do"</span>
           <span>[kat] "to bite"</span><span>[kʰat] "to interrupt"</span>
         </div>
-        <div class="tr ko-supp" style="font-size:15.5px; margin-top:6px;">태국어에서는 기식 유무만 다른 최소대립쌍이 있어 기식이 변별 자질이다.</div>
       </div>
-      <hr class="hair">
-      <p class="lead" style="font-size:16px;">Consonant <b>length</b> is phonemic in Italian (<em>nonno/nono</em>) and Luganda; ASL signs contrast minimally in handshape, movement, or location.</p>
-      <p class="lead" style="font-size:16px; margin-top:8px;"><b>Phonetic representation</b> shows how sounds are pronounced; <b>phonemic representation</b> shows how they pattern.
-    <span class="ko-supp" style="display:block;">음성 표상(phonetic representation)은 발음을, 음소 표상(phonemic representation)은 소리의 패턴을 보여 준다.</span></p>
+      <div class="quote-stack compact" style="margin-top:18px; text-wrap:balance;">
+        <p>In <b>English</b> the six phones are allophones of three phonemes, /p, t, k/.</p>
+        <p>In <b>Thai</b> they are six phonemes, so aspiration is <b>distinctive</b>.</p>
+      </div>
     </div>
   </div>
+  <p class="lead" style="font-size:17px; margin-top:22px;">Pronunciation alone cannot tell us what is distinctive. A <b>phonetic representation</b> shows how sounds are pronounced; a <b>phonemic representation</b> shows how they pattern.
+    <span class="ko-supp" style="display:block;">발음만으로는 무엇이 변별적인지 알 수 없다. 음성 표상(phonetic representation)은 발음을, 음소 표상(phonemic representation)은 소리의 패턴을 보여 준다.</span></p>
   <aside class="notes">
-    같은 음성 목록이라도 언어마다 조직이 다릅니다: 태국어 유기음은 음소적. 이탈리아어·루간다어의
-    자음 길이, ASL의 수형·이동·위치 최소대립까지: '변별성은 언어 상대적'이라는 일반화입니다.
-    다음 슬라이드: 교재가 같은 쪽에서 드는 한국어 모음 길이 최소대립쌍.
+    같은 음성 목록이라도 언어마다 조직이 다릅니다. 영어에서 [p t k pʰ tʰ kʰ]는 /p t k/ 세 음소의 이음이고, 태국어에서는
+    최소대립쌍을 이루는 여섯 음소입니다(p.230). 그래서 기식은 태국어에서 변별적, 영어에서 잉여적입니다.
+    맺음 문장의 음성 표상·음소 표상 구분은 교재가 태국어 예 바로 뒤에 두는 일반화입니다.
+    다음 슬라이드: 같은 논리를 길이(length)에 적용합니다(한국어 모음 길이, 이탈리아어·루간다어 자음 길이, ASL).
   </aside>
 </section>
 
-<!-- ══ 23 · Phonemic Patterns · Korean vowel length ══ -->
+<!-- ══ 23 · Phonemic Patterns · Length (Korean, Italian, Luganda) and ASL ══ -->
 <section data-kicker="CH.6 P.230" data-path="Phonemes: The Phonological Units of Language">
   <h2 style="font-size:36px;">Phonemic Patterns May Vary across Languages</h2>
   <div class="cols">
-    <div class="def">In English, lengthening a vowel or consonant never creates a new word: length is <b>nonphonemic</b>. In some dialects of Korean, vowel length alone separates words, so there it is a <b>distinctive</b>, unpredictable feature.
-      <span class="ko-supp" style="display:block; margin-top:8px;">영어에서 길이는 새 단어를 만들지 못하지만, 한국어 일부 방언에서는 모음 길이만으로 단어가 갈리므로 변별 자질이다.</span></div>
+    <div class="def">In English, prolonging a vowel or consonant never creates a new word: length is <b>nonphonemic</b>. In other languages length alone separates words, so there it is a <b>distinctive</b>, unpredictable feature.
+      <span class="ko-supp" style="display:block; margin-top:8px;">영어에서 길이는 새 단어를 만들지 못하지만, 길이만으로 단어가 갈리는 언어에서는 길이가 변별 자질이다.</span></div>
     <div>
       <div class="gloss-set">
-        <div class="langlab">KOREAN · VOWEL LENGTH IS CONTRASTIVE</div>
+        <div class="langlab">SOME DIALECTS OF KOREAN · VOWEL LENGTH</div>
         <table class="len">
           <thead><tr><th>SHORT VOWEL</th><th>LONG VOWEL</th></tr></thead>
           <tbody>
@@ -642,15 +651,25 @@
           </tbody>
         </table>
       </div>
-      <hr class="hair">
-      <p class="lead" style="font-size:16px;">Hangul spells each pair identically; only the length mark <b>ː</b> tells them apart. <span style="font: italic 400 14px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, p.230)</span>
-        <span class="ko-supp" style="display:block; margin-top:4px;">한글 표기는 같고, 장음 기호 ː만이 두 단어를 구별한다.</span></p>
+      <hr class="hair" style="margin:12px 0;">
+      <div class="gloss-set">
+        <div class="langlab" style="margin-bottom:8px;">ITALIAN · LUGANDA · CONSONANT LENGTH</div>
+        <div class="pairs2" style="grid-template-columns:1fr 1fr; column-gap:0;">
+          <span><i>nono</i> "ninth"</span><span><i>nonno</i> "grandfather"</span>
+          <span>/kula/ "grow up"</span><span>/kːula/ "treasure"</span>
+        </div>
+      </div>
     </div>
   </div>
+  <p class="lead" style="font-size:17px; margin-top:16px;">ASL has minimal pairs too, differing only in <b>handshape</b>, <b>movement</b>, or <b>location</b>.
+    <span class="ko-supp" style="display:block;">미국 수어(ASL)에서도 수형, 움직임, 위치 가운데 하나만 다른 최소대립쌍이 있다.</span></p>
   <aside class="notes">
     교재 p.230: 영어에서 모음·자음 길이는 비음소적(늘여 발음해도 다른 단어가 되지 않음)이지만, 한국어 일부 방언에서는
     모음 길이가 음소적이라며 il/iːl(날/노동), seda/seːda(세다: 헤아리다/힘이 세다), kul/kuːl(굴: 조개/터널) 세 쌍을 듭니다.
-    같은 자질(길이)이 영어에서는 잉여적, 이 방언들에서는 변별적이라는 점이 앞 슬라이드의 태국어 유기음과 같은 논리입니다.
+    한글 표기는 쌍마다 같고 길이만 다르다는 점을 표에서 짚어 주세요(한글 병기는 교재에 없는 보충).
+    p.231: 자음 길이는 이탈리아어(nono "아홉째" / nonno "할아버지")와 루간다어(/kula/ "자라다" / /kːula/ "보물")에서 음소적입니다.
+    ASL: candy·apple·jealous는 수형만, summer·ugly·dry는 위치만, tape·chair·train은 움직임만 다른 최소 집합입니다(p.231).
+    같은 자질(길이)이 영어에서는 잉여적, 이 언어들에서는 변별적이라는 점이 앞 슬라이드의 태국어 유기음과 같은 논리입니다.
     [교수 노트 · 교재 밖] 서울의 젊은 화자 상당수는 이미 모음 장단을 구별하지 않습니다(장단 대립의 소실이 진행 중).
     교재가 "some dialects"라고 한정한 이유로 연결하고, 학생들에게 자기 발음에서 일(日)/일(事), 굴/굴(窟)이 구별되는지
     직접 말해 보게 하면 좋습니다. 세다 쌍의 장단은 사전 표기와 다를 수 있으니 수업 전 표준국어대사전 발음 정보로 확인하세요.
@@ -700,21 +719,31 @@
   </aside>
 </section>
 
-<!-- ══ 26 · Feature Specifications ══ -->
+<!-- ══ 26 · Feature Specifications · Table 6.5 ══ -->
 <section data-kicker="CH.6 P.232" data-path="Phonemes: The Phonological Units of Language">
   <h2 style="font-size:36px;">Feature Specifications for American English Consonants and Vowels</h2>
-  <div class="cols">
-    <div class="def">The book's Tables 6.5–6.6 give a feature matrix for every English phoneme: the full inventory as +/− grids.
-      <span class="ko-supp" style="display:block; margin-top:8px;">교재 Table 6.5–6.6은 영어의 모든 음소를 +/− 자질 행렬로 제시한다.</span></div>
-    <div class="quote-stack">
-      <p>[+high] picks out [i ɪ u ʊ]: the high vowels.</p>
-      <p>[+voice, −continuant] picks out [b m d n g ŋ dʒ]: the voiced stops.</p>
-      <p>Any class a rule needs can be <b>read off the chart</b> by its features.</p>
-    </div>
+  <p class="lead" style="font-size:17px; margin:0;">Every English phoneme has a <b>feature matrix</b>. Segments that share a value for one or more features form a natural class.
+    <span class="ko-supp" style="display:block;">영어 음소마다 자질 행렬이 있고, 하나 이상의 자질 값이 같은 분절음들이 자연 부류를 이룬다.</span></p>
+  <div class="small-label" style="margin:16px 0 4px;">VOWELS · CF. TABLE 6.5, P.233</div>
+  <table class="ed-table fmat vow">
+    <tr><th></th><th class="c">i</th><th class="c">ɪ</th><th class="c">e</th><th class="c">ɛ</th><th class="c">æ</th><th class="c">u</th><th class="c">ʊ</th><th class="c">o</th><th class="c">ɔ</th><th class="c">a</th><th class="c">ʌ</th><th class="c">ə</th></tr>
+    <tr><td>high</td><td class="c chg">+</td><td class="c chg">+</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c chg">+</td><td class="c chg">+</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td></tr>
+    <tr><td>low</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c">−</td></tr>
+    <tr><td>back</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c">−</td><td class="c">−</td><td class="c">−</td></tr>
+    <tr><td>central</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td></tr>
+    <tr><td>round</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c">−</td><td class="c">−</td><td class="c">−</td></tr>
+    <tr><td>tense</td><td class="c p">+</td><td class="c">−</td><td class="c p">+</td><td class="c">−</td><td class="c">−</td><td class="c p">+</td><td class="c">−</td><td class="c p">+</td><td class="c p">+</td><td class="c p">+</td><td class="c">−</td><td class="c">−</td></tr>
+  </table>
+  <div class="quote-stack compact" style="margin-top:14px;">
+    <p><b>[+high]</b> picks out /i, ɪ, u, ʊ/: the high vowels.</p>
+    <p><b>[+voiced, −continuant]</b> picks out /b, m, d, n, g, ŋ, dʒ/: the voiced stops (Table 6.6, p.234).</p>
   </div>
   <aside class="notes">
-    교재 표 6.5(모음)·6.6(자음)의 요지: 전체 음소 목록이 자질 행렬로 명세되고, 규칙이 참조하는
-    자연 부류는 자질 조합으로 바로 읽힙니다. 표 전체 암기가 아니라 '읽는 법'을 익히게 하세요.
+    교재 Table 6.5(p.233)의 모음 자질 명세입니다. 열 하나를 세로로 읽으면 그 모음의 자질 행렬이고, 행 하나를 가로로 읽으면
+    자연 부류가 나옵니다(강조한 high 행의 +: /i ɪ u ʊ/). 학생들에게 다른 부류를 직접 읽게 해 보세요:
+    [+back, +round]는 /u ʊ o ɔ/, [+central]은 /a ʌ ə/, [+tense]는 /i e u o ɔ a/.
+    자음 표(Table 6.6, p.234)는 24개 음소 × 13개 자질이라 화면에 싣지 않았습니다. 교재를 펴서
+    [+voiced, −continuant]가 /b m d n g ŋ dʒ/를 가려내는지 확인하게 하세요. 표 전체 암기가 아니라 '읽는 법'이 목표입니다.
   </aside>
 </section>
 
