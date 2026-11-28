@@ -128,7 +128,12 @@
     .steps li b { color: var(--ed-accent); }
     .steps .rule-in { font: 400 17px 'Lora'; color: var(--ed-ink); white-space: nowrap; }
     .morph-result { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--ed-ink); font: 400 17px/1.5 'Lora'; color: var(--ed-ink); }
-    .morph-result .no { font: 600 11px 'Space Grotesk'; letter-spacing: 0.14em; color: var(--ed-muted); font-style: normal; margin-right: 8px; }
+    /* 28번 결론: 음소 | 비전설 모음·[r] 앞 | 전설 모음 앞. 구개음 열만 색으로 표시 */
+    .morph-result .alt { display: grid; grid-template-columns: repeat(3, max-content); column-gap: 40px; row-gap: 2px; align-items: baseline; font: 400 19px/1.4 'Lora'; color: var(--ed-ink); }
+    .morph-result .alt .h { font: 600 11px 'Space Grotesk'; letter-spacing: 0.14em; color: var(--ed-muted); padding-bottom: 2px; }
+    .morph-result .alt .h .env { font: 400 15px 'Lora'; letter-spacing: 0; }
+    .morph-result .alt .pal { color: var(--ed-accent); }
+    .morph-result .concl { margin: 8px 0 0; font: 400 16px/1.45 'Lora', 'Noto Serif KR'; color: var(--ed-body); }
     /* 요점 + 예시 줄 */
     .eg-line { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 4px; }
     .eg-line > span { white-space: nowrap; }
@@ -855,8 +860,15 @@
         <li class="fragment"><b>Phonemes and allophones?</b> Both choices give equally simple rules, so the natural one decides: velars palatalize before front vowels (assimilation). The phonemes are <b>/k/</b> and <b>/x/</b>.</li>
         <li class="fragment"><b>The rule?</b> With no redundant features: <span class="rule-in">[+velar] → [+palatal] / <span class="slot"></span> [−back]</span></li>
       </ol>
-      <div class="morph-result fragment"><span class="no">/k/</span>[k] ~ [c]&nbsp;&nbsp;&nbsp;<span class="no">/x/</span>[x] ~ [ç]: velars surface as palatals before front vowels.
-        <span class="ko-supp" style="display:block; font-style:normal; font-size:14.5px;">/k/와 /x/는 전설 모음 앞에서 각각 구개음 [c], [ç]로 실현된다.</span></div>
+      <div class="morph-result fragment">
+        <div class="alt">
+          <span class="h">PHONEME</span><span class="h">BEFORE <span class="env">[a o u r]</span></span><span class="h">BEFORE <span class="env">[i e]</span></span>
+          <span>/k/</span><span>[k]</span><span class="pal">[c]</span>
+          <span>/x/</span><span>[x]</span><span class="pal">[ç]</span>
+        </div>
+        <p class="concl">Velars surface as palatals before front vowels.
+          <span class="ko-supp" style="display:block; font-size:14.5px;">/k/와 /x/는 전설 모음 앞에서 각각 구개음 [c], [ç]로 실현된다.</span></p>
+      </div>
     </div>
   </div>
   <aside class="notes">
