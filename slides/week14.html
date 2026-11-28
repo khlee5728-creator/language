@@ -64,6 +64,11 @@
     .arr .f { font: 400 21px 'Lora'; color: var(--ed-ink); word-spacing: 0.25em; }
     .arr .f.no { color: var(--ed-muted); }
 
+    /* 규칙의 빈자리 막대: 밑줄 글자(_) 두 개를 이으면 사이가 끊겨 보여서 선 하나로 그린다 */
+    .slot { display: inline-block; width: 1.25em; height: 0; border-bottom: max(1px, 0.055em) solid currentColor; vertical-align: -0.12em; }
+    /* 강세 모음 V́: 결합 부호를 쓰면 대체 글꼴로 바뀌고 부호가 옆으로 밀려서, 부호만 따로 얹는다 */
+    .vacc { position: relative; }
+    .vacc::after { content: "´"; position: absolute; left: 50%; top: -0.36em; transform: translateX(-28%); font-style: normal; }
     /* 규칙 표시: 헤어라인 프레임 세리프 라인 */
     .rule-line { border-top: 1px solid var(--ed-line); border-bottom: 1px solid var(--ed-line);
       padding: 20px 0; margin: 20px 0; text-align: center;
@@ -251,12 +256,12 @@
   <h2>Assimilation Rules</h2>
   <p class="lead" style="font-size:18px; max-width:660px;">Like E = mc², the rule is a shorthand: <em>"A becomes B in the environment after C and before D."</em> The nasalization rule:
     <span class="ko-supp" style="display:block;">E = mc²처럼 규칙 표기도 약식 표기다: 'A는 C 뒤, D 앞이라는 환경에서 B가 된다.'</span></p>
-  <div class="rule-line">V <b>→</b> [+nasal] <b>/</b> __ [+nasal] <b>$</b></div>
+  <div class="rule-line">V <b>→</b> [+nasal] <b>/</b> <span class="slot"></span> [+nasal] <b>$</b></div>
   <div class="rule-read">
     <div class="seg"><span class="sym">V</span><span class="gl">vowels</span></div>
     <div class="seg"><span class="sym">→ [+nasal]</span><span class="gl">become nasalized</span></div>
     <div class="seg"><span class="sym">/</span><span class="gl">in the environment</span></div>
-    <div class="seg"><span class="sym">__ [+nasal]</span><span class="gl">before nasal segments</span></div>
+    <div class="seg"><span class="sym"><span class="slot"></span> [+nasal]</span><span class="gl">before nasal segments</span></div>
     <div class="seg"><span class="sym">$</span><span class="gl">within a syllable</span></div>
   </div>
   <p class="lead" style="font-size:16px; margin-top:20px;">The underscore marks the target's position; the <b>$</b> is a syllable boundary: it keeps the rule from crossing over, so <em>den</em> /dɛn/ → [dɛ̃n] (but <em>deck</em> stays oral), while <em>denote</em> /di$not/ does not nasalize.
@@ -306,7 +311,7 @@
       <div class="small-label" style="margin-bottom:12px;">INSERTION (EPENTHESIS)</div>
       <hr class="hair" style="margin:0 0 14px;">
       <p class="lead" style="font-size:18px;">A whole segment is added: the schwa of <em>buses</em> [bʌsəz] and <em>mended</em> [mɛndəd].</p>
-      <div class="rule-mini">∅ <b>→</b> ə <b>/</b> [+sibilant] __ [+sibilant]</div>
+      <div class="rule-mini">∅ <b>→</b> ə <b>/</b> [+sibilant] <span class="slot"></span> [+sibilant]</div>
       <div class="rule-mini-gl">nothing (∅) becomes schwa between two sibilants</div>
     </div>
     <div>
@@ -759,7 +764,7 @@
   <h2>Phonological Analysis</h2>
   <p class="lead" style="font-size:18px; max-width:660px;"><em>writer</em> and <em>rider</em> both surface as [raɪɾər], but <em>write</em> [raɪt] and <em>ride</em> [raɪd] keep the stops. <button class="say-btn mini" data-say="writer, rider, write, ride" data-lang="en-US">listen</button>
     <span class="ko-supp" style="display:block;">writer와 rider는 둘 다 [raɪɾər]로 발음되지만, write와 ride에서는 파열음이 그대로 남는다.</span></p>
-  <div class="rule-line" style="font-size:26px;">/t/, /d/ <b>→</b> [ɾ] <b>/</b> V́ __ V</div>
+  <div class="rule-line" style="font-size:26px;">/t/, /d/ <b>→</b> [ɾ] <b>/</b> <span class="vacc">V</span> <span class="slot"></span> V</div>
   <p class="lead" style="font-size:17px; max-width:660px;">The flap occurs <b>only</b> between a stressed and an unstressed vowel, where [t] and [d] never do.
     <span class="rel-line">Complementary distribution: [ɾ] is an allophone of <b>both</b> /t/ and /d/.</span>
     <span class="rel-line">So phonemically <em>writer</em> is /raɪtər/ and <em>rider</em> /raɪdər/, as <em>write</em> and <em>ride</em> show.</span>
@@ -799,7 +804,7 @@
         <li class="fragment"><b>Minimal pairs?</b> [kano] / [xano] and [cino] / [çino], so [k] ≠ [x] and [c] ≠ [ç]. No pair separates [k] / [c] or [x] / [ç].</li>
         <li class="fragment"><b>Complementary distribution?</b> [k] and [x] occur only before [a o u r]; [c] and [ç] only before the front vowels [i e]. By phonetic similarity, pair stop with stop ([k] / [c]) and fricative with fricative ([x] / [ç]).</li>
         <li class="fragment"><b>Phonemes and allophones?</b> Both choices give equally simple rules, so the natural one decides: velars palatalize before front vowels (assimilation). The phonemes are <b>/k/</b> and <b>/x/</b>.</li>
-        <li class="fragment"><b>The rule?</b> With no redundant features: <span class="rule-in">[+velar] → [+palatal] / __ [−back]</span></li>
+        <li class="fragment"><b>The rule?</b> With no redundant features: <span class="rule-in">[+velar] → [+palatal] / <span class="slot"></span> [−back]</span></li>
       </ol>
       <div class="morph-result fragment"><span class="no">/k/</span>[k] ~ [c]&nbsp;&nbsp;&nbsp;<span class="no">/x/</span>[x] ~ [ç]: velars surface as palatals before front vowels.
         <span class="ko-supp" style="display:block; font-style:normal; font-size:14.5px;">/k/와 /x/는 전설 모음 앞에서 각각 구개음 [c], [ç]로 실현된다.</span></div>
@@ -868,14 +873,14 @@
 <!-- ══ 26 · Exercise Q4 ══ -->
 <section data-kicker="CH.6 · PRACTICE 04">
   <div class="mcq" data-qid="w14-q4">
-    <div class="mcq-q"><span class="qnum">Q4</span>The rule <em>V → [+nasal] / __ [+nasal] $</em> should be read as:
+    <div class="mcq-q"><span class="qnum">Q4</span>The rule <em>V → [+nasal] / <span class="slot"></span> [+nasal] $</em> should be read as:
       <span style="font: italic 400 15px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, p.236)</span></div>
     <div class="mcq-opts">
       <button class="mcq-opt" data-correct="true"><span class="opt-key">A</span>A vowel nasalizes before a nasal consonant in the same syllable.</button>
       <button class="mcq-opt"><span class="opt-key">B</span>A nasal consonant becomes a vowel before another nasal.</button>
       <button class="mcq-opt"><span class="opt-key">C</span>A vowel is deleted after a nasal consonant.</button>
     </div>
-    <div class="mcq-explain"><span class="lbl">Explanation</span>The target (left of →) is a vowel; the change is [+nasal]; the environment places the vowel before a [+nasal] segment marked by the bar __. The <b>$</b> is a syllable boundary, so nasalization applies only within one syllable (<em>den</em> [dɛ̃n]), not across it (<em>denote</em>).</div>
+    <div class="mcq-explain"><span class="lbl">Explanation</span>The target (left of →) is a vowel; the change is [+nasal]; the environment places the vowel before a [+nasal] segment marked by the bar <span class="slot"></span>. The <b>$</b> is a syllable boundary, so nasalization applies only within one syllable (<em>den</em> [dɛ̃n]), not across it (<em>denote</em>).</div>
   </div>
   <p class="ko-supp" style="font-size:14px; margin-top:16px;">더 풀어보기: 교재 Ch.6 Exercises(pp.255–268)의 자료에서 규칙 도출, 음절 분석, 음소배열 판별을 과제로 권장.</p>
   <aside class="notes">
@@ -889,7 +894,7 @@
   <ol class="recap" style="max-width:680px;">
     <li>Rules derive <b>phonetic forms from phonemic ones</b>: a derivation</li>
     <li>Four functions: <b>change values · add features · delete segments · add segments</b></li>
-    <li>Written <i>A → B / C __ D</i>, targeting <b>natural classes</b>; order can matter</li>
+    <li>Written <i>A → B / C <span class="slot"></span> D</i>, targeting <b>natural classes</b>; order can matter</li>
     <li>The <b>syllable</b>: σ → Onset + Rime (Nucleus + Coda); only the nucleus is obligatory</li>
     <li><b>Stress and intonation</b> are prosodic, rule-governed, and can contrast meaning</li>
     <li><b>Phonotactics</b>: <i>blick</i>, not <i>*lbick</i>; rules exist partly to enforce it</li>
