@@ -39,6 +39,20 @@
     .reveal table.ed-table.pairs td { padding: 8px 18px 8px 0; }
     .reveal table.ed-table.pairs td i { font: italic 400 21px 'Lora'; color: var(--ed-ink); margin-right: 10px; }
     .reveal table.ed-table.pairs td .g { font: 400 14.5px 'Lora'; color: var(--ed-muted); white-space: nowrap; }
+    /* 10번: 모음 약화 쌍(교재 p.241의 A·B 열). 음소 | 강세형 | 비강세형 | 듣기. 해당 모음 글자만 색으로 강조 */
+    .reveal table.ed-table.pairs.vred { max-width: none; width: 100%; }
+    .reveal table.ed-table.pairs.vred td { padding: 7px 8px 7px 0; white-space: nowrap; }
+    .reveal table.ed-table.pairs.vred td i { font-size: 20px; margin-right: 6px; }
+    .reveal table.ed-table.pairs.vred td i b { color: var(--ed-accent); }
+    .reveal table.ed-table.pairs.vred td .g { font-size: 17px; color: var(--ed-ink); }
+    .reveal table.ed-table.pairs.vred td.ph { width: 36px; font: 400 17px 'Lora'; color: var(--ed-muted); }
+    .reveal table.ed-table.pairs.vred td.sy { width: 30px; padding-right: 0; text-align: right; }
+    /* 15번: 강세 최소대립쌍. 낱말 아래에 품사·뜻을 한 줄로 받치고, 듣기 단추는 좁은 셋째 열에 둔다 */
+    .reveal table.ed-table.pairs.stack { max-width: none; width: 100%; }
+    .reveal table.ed-table.pairs.stack td { padding: 7px 12px 7px 0; vertical-align: top; }
+    .reveal table.ed-table.pairs.stack td i { display: block; margin-right: 0; }
+    .reveal table.ed-table.pairs.stack td .g { display: block; }
+    .reveal table.ed-table.pairs.stack td.sy { width: 34px; padding-right: 0; text-align: right; vertical-align: middle; }
 
     /* 목차 두 단 */
     .reveal ol.recap.toc2 { columns: 2; column-gap: 44px; max-width: none; }
@@ -197,7 +211,7 @@
     <div class="quote-stack">
       <p>English nasals /m n ŋ/ are always voiced and back vowels /u ʊ o ɔ/ always round, so these values need not be stored: <b>underspecification</b>.</p>
       <p>The phonetic form is an abstraction too: it leaves out absolute pitch, speed and loudness.</p>
-      <p>Rules differ across languages, but their <b>kinds</b>, and the natural classes they target, are universal.</p>
+      <p>Rules differ across languages, but their kinds, and the natural classes they target, are <b>universal</b>.</p>
     </div>
   </div>
   <aside class="notes">
@@ -214,14 +228,14 @@
   <div class="cols">
     <div class="def">Many rules flip a feature value to its opposite, or add a feature the phonemic form never had.
       <span class="ko-supp" style="display:block; margin-top:8px;">많은 규칙은 자질 값을 반대로 바꾸거나, 음소형에 없던 자질을 새로 더한다.</span></div>
-    <div class="quote-stack">
-      <p>The plural /z/ turns <b>[−voiced]</b> after a voiceless sound: <i>cats</i> /kæt+z/ → [kæts].</p>
-      <p>The negative /ɪn/ shifts its <b>place</b>: <i>impossible, intolerant, incongruous</i>.</p>
-      <p>Aspiration <b>adds</b> a nondistinctive feature: <i>pit</i>, <i>repeat</i>; even across a consonant, <i>crib</i>, <i>clip</i>, <i>quip</i>; and the affricate of <i>chip</i>.</p>
+    <div class="quote-stack" style="text-wrap:balance;">
+      <p>The plural /z/ turns <b>[−voiced]</b> after a voiceless sound.<br><span style="white-space:nowrap;"><i>cats</i> /kæt+z/ → [kæts]</span></p>
+      <p>The negative /ɪn/ shifts its <b>place</b>.<br><span style="white-space:nowrap;"><i>impossible</i> · <i>intolerant</i> · <i>incongruous</i></span></p>
+      <p>Aspiration adds <b>[+aspirated]</b>, a nondistinctive feature.<br><span style="white-space:nowrap;"><i>pit</i> · <i>repeat</i> · affricate <i>chip</i></span><br><span style="white-space:nowrap;">across a consonant: <i>crib</i> · <i>clip</i> · <i>quip</i></span></p>
     </div>
   </div>
   <hr class="hair" style="margin:16px 0 10px;">
-  <p class="lead" style="font-size:16px; margin:0;"><b>Aspiration rule</b>: a voiceless noncontinuant becomes [+aspirated] at the start of a syllable before a stressed vowel, with or without a consonant in between. So the /p/ of <em>inspect</em> and <em>compass</em> stays plain.
+  <p class="lead" style="font-size:16px; margin:0;"><b>Aspiration rule</b>: a voiceless noncontinuant becomes [+aspirated] at the start of a syllable before a stressed vowel, with or without a consonant in between.<br>So the /p/ of <em>inspect</em> and <em>compass</em> stays plain.
     <span class="ko-supp" style="display:block;">기식음화 규칙: 음절 첫머리의 무성 비지속음은 강세 모음 앞에서(사이에 자음이 하나 끼어도) 기식 자질을 얻는다.</span></p>
   <aside class="notes">
     자질 변경 규칙의 세 사례: 복수 어미의 유성성 동화, 부정 접두사 /ɪn/의 조음위치 동화(homorganic),
@@ -369,17 +383,27 @@
     <div class="def">The same phone can realize <b>several</b> phonemes, so the phonetic form alone cannot reveal the phonemic one.
       <span class="ko-supp" style="display:block; margin-top:8px;">같은 음성이 여러 음소를 실현할 수 있으므로, 음성형만 보고는 음소형을 알아낼 수 없다.</span></div>
     <div>
-      <ul class="exlist">
-        <li><span class="no">/i/</span><span>compete [i] · competition [ə]<button class="say-btn mini" data-say="compete, competition" data-lang="en-US">♪</button></span></li>
-        <li><span class="no">/e/</span><span>maintain [e] · maintenance [ə]<button class="say-btn mini" data-say="maintain, maintenance" data-lang="en-US">♪</button></span></li>
-        <li><span class="no">/o/</span><span>phone [o] · phonetic [ə]<button class="say-btn mini" data-say="phone, phonetic" data-lang="en-US">♪</button></span></li>
-      </ul>
-      <p class="lead" style="font-size:16px; margin:8px 0 0;"><b>Schwa rule</b>: a vowel becomes [ə] when it is unstressed, so [ə] is an allophone of every English vowel phoneme.
+      <table class="ed-table pairs vred">
+        <thead><tr><th></th><th>Stressed</th><th>Unstressed</th><th></th></tr></thead>
+        <tbody>
+          <tr><td class="ph">/i/</td><td><i>comp<b>e</b>te</i><span class="g">[i]</span></td><td><i>comp<b>e</b>tition</i><span class="g">[ə]</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="compete, competition" data-lang="en-US">♪</button></td></tr>
+          <tr><td class="ph">/e/</td><td><i>maint<b>ai</b>n</i><span class="g">[e]</span></td><td><i>maint<b>e</b>nance</i><span class="g">[ə]</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="maintain, maintenance" data-lang="en-US">♪</button></td></tr>
+          <tr><td class="ph">/o/</td><td><i>ph<b>o</b>ne</i><span class="g">[o]</span></td><td><i>ph<b>o</b>netic</i><span class="g">[ə]</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="phone, phonetic" data-lang="en-US">♪</button></td></tr>
+        </tbody>
+      </table>
+      <p class="lead" style="font-size:16px; margin:12px 0 0;"><b>Schwa rule</b>: a vowel becomes [ə] when it is unstressed, so [ə] is an allophone of every English vowel phoneme.
     <span class="ko-supp" style="display:block;">슈와 규칙: 강세 없는 모음은 [ə]가 되므로, [ə]는 영어의 모든 모음 음소의 이음이다.</span></p>
-      <hr class="hair">
-      <p class="lead" style="font-size:16px;">German devoices final obstruents: <em>Bund</em> /bʊnd/ and <em>bunt</em> /bʊnt/ are both [bʊnt]; [t] serves /d/ <b>and</b> /t/.</p>
     </div>
   </div>
+  <hr class="hair" style="margin:16px 0 12px;">
+  <div class="gloss-set">
+    <div class="langlab" style="margin-bottom:6px;">GERMAN · FINAL OBSTRUENTS DEVOICE</div>
+    <div class="sent pair"><i>Bund</i> /bʊnd/ → [bʊnt] · <i>bunt</i> /bʊnt/ → [bʊnt]</div>
+  </div>
+  <p class="lead" style="font-size:16px; margin-top:8px;">So one phone, [t], realizes <b>two</b> phonemes: /d/ and /t/.</p>
   <aside class="notes">
     비강세 모음은 슈와로 환원되므로 [ə]는 여러 음소의 실현입니다. 독일어 어말 무성음화(Bund/bunt)도
     many-to-one: [bʊnt]만 듣고는 기저형을 알 수 없고, 관련형(Bundes 등)이 필요합니다. [ə]는 사실상 모든 영어 모음 음소의 이음이 될 수 있다는 점도 언급하세요.
@@ -486,11 +510,18 @@
     <div class="def">In every English content word one or more syllables are <b>stressed</b>, and stress can be <b>contrastive</b>.
       <span class="ko-supp" style="display:block; margin-top:8px;">영어의 모든 내용어에서는 하나 이상의 음절에 강세(stress)가 놓이며, 강세는 뜻을 가르는 대립적 자질이 될 수 있다.</span></div>
     <div>
-      <ul class="exlist">
-        <li><span class="no">N</span><span><i>pérvert</i> · <i>súbject</i><button class="say-btn mini" data-say="My neighbor is a pervert. Let's change the subject." data-lang="en-US">♪</button></span></li>
-        <li><span class="no">V</span><span><i>pervért</i> · <i>subjéct</i><button class="say-btn mini" data-say="Don't pervert the idea. He'll subject us to criticism." data-lang="en-US">♪</button></span></li>
-        <li><span class="no">A·N</span><span><i>inválid</i> "not valid" · <i>ínvalid</i> "a sickly person"<button class="say-btn mini" data-say="That argument is invalid. He has been an invalid for years." data-lang="en-US">♪</button></span></li>
-      </ul>
+      <div class="small-label" style="margin-bottom:4px;">SAME SPELLING · DIFFERENT STRESS</div>
+      <table class="ed-table pairs stack">
+        <thead><tr><th>1st syllable</th><th>2nd syllable</th><th></th></tr></thead>
+        <tbody>
+          <tr><td><i>pérvert</i><span class="g">noun</span></td><td><i>pervért</i><span class="g">verb</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="My neighbor is a pervert. Don't pervert the idea." data-lang="en-US">♪</button></td></tr>
+          <tr><td><i>súbject</i><span class="g">noun</span></td><td><i>subjéct</i><span class="g">verb</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="Let's change the subject. He'll subject us to criticism." data-lang="en-US">♪</button></td></tr>
+          <tr><td><i>ínvalid</i><span class="g">noun, "a sickly person"</span></td><td><i>inválid</i><span class="g">adjective, "not valid"</span></td>
+              <td class="sy"><button class="say-btn mini" data-say="He has been an invalid for years. That argument is invalid." data-lang="en-US">♪</button></td></tr>
+        </tbody>
+      </table>
       <p class="lead" style="font-size:16px; margin-top:14px;">Stress here separates nouns from verbs, and other categories too. The acute accent (´) marks the stressed syllable.</p>
     </div>
   </div>
