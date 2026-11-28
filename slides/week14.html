@@ -48,7 +48,14 @@
     .tn-set { border-top: 1px solid var(--ed-line); padding: 12px 0 10px; }
     .tn-set:last-of-type { border-bottom: 1px solid var(--ed-line); }
     .tn-sent { font: italic 400 25px/1.9 'Lora'; color: var(--ed-ink); margin: 2px 0 2px; }
-    .tn-sent .pk { display: inline-block; transform: translateY(-0.42em); color: var(--ed-accent); }
+    /* 19번: 음높이 곡선. 글자는 한 줄에 그대로 두고 선으로만 높낮이를 그린다(낮으면 글자 아래, 높으면 글자 위).
+       .lo = 낮은 구간, .hi = 높은 구간(왼쪽 세로선으로 올라감), .hi.back = 다시 내려옴, .hi.fall = 끝에서 떨어짐 */
+    .tn-sent .lo, .tn-sent .hi { padding: 1px 0 2px; border-top: 1.5px solid transparent; border-bottom: 1.5px solid transparent; }
+    .tn-sent .lo { border-bottom-color: var(--ed-muted); }
+    .tn-sent .hi { border-top-color: var(--ed-muted); border-left: 1.5px solid var(--ed-muted); padding-left: 0.12em; }
+    .tn-sent .hi.back { border-right: 1.5px solid var(--ed-muted); padding-right: 0.1em; }
+    .tn-sent .hi.fall { border-right: 1.5px solid var(--ed-muted); border-top-right-radius: 0.9em 100%; padding-right: 0.3em; }
+    .tn-sent .pk { color: var(--ed-accent); }
     .tn-note { font: 400 16px/1.45 'Lora', 'Noto Serif KR'; color: var(--ed-body); }
 
     /* 20 네 음소 배열 */
@@ -559,20 +566,20 @@
     <span class="ko-supp" style="display:block; font-size:15px;">글로는 중의적인 문장도 말로 하면 음높이 곡선이 달라 중의성이 사라질 수 있다.</span></p>
   <div class="tn-set">
     <div class="small-label">ISOLDE IS TO FOLLOW TRISTRAM</div>
-    <div class="tn-sent">Tristram left directions for Isolde to <span class="pk">fól</span>low.</div>
+    <div class="tn-sent"><span class="lo">Tristram left directions for Isolde to </span><span class="hi fall"><span class="pk">fól</span>low.</span></div>
     <div class="tn-note">Pitch rises on the first syllable of <i>follow</i>, then falls; primary stress is on <i>follow</i>.
       <span class="ko-supp" style="display:block; font-size:14.5px;">follow의 첫 음절에서 음이 올라갔다 내려가며, 1차 강세는 follow에 온다.</span></div>
   </div>
   <div class="tn-set">
     <div class="small-label">ISOLDE IS TO FOLLOW THE DIRECTIONS</div>
-    <div class="tn-sent">Tristram left di<span class="pk">réc</span>tions for Isolde to follow.</div>
+    <div class="tn-sent"><span class="lo">Tristram left di</span><span class="hi back"><span class="pk">réc</span>tions</span><span class="lo"> for Isolde to follow.</span></div>
     <div class="tn-note">The highest pitch falls on the second syllable of <i>directions</i>; primary stress is on <i>directions</i>.
       <span class="ko-supp" style="display:block; font-size:14.5px;">가장 높은 음은 directions의 둘째 음절에 오며, 1차 강세는 directions에 온다.</span></div>
   </div>
-  <p style="font: italic 400 14px 'Lora'; color: var(--ed-muted); margin-top:8px;">Raised syllable = pitch peak (cf. textbook Ch.6, p.246)</p>
+  <p style="font: italic 400 14px 'Lora'; color: var(--ed-muted); margin-top:8px;">Line = pitch contour: below the words when low, above them when high (cf. textbook Ch.6, p.246)</p>
   <aside class="notes">
     교재 p.246의 Tristram 문장은 글로는 중의적입니다. Isolde가 Tristram을 따라가라는 뜻이면 follow의 첫 음절에서 음이 올랐다 내려가고,
-    지시문을 읽고 따르라는 뜻이면 directions의 둘째 음절이 가장 높습니다. 위로 올린 음절이 음높이의 정점입니다(교재의 곡선 표기를 단순화).
+    지시문을 읽고 따르라는 뜻이면 directions의 둘째 음절이 가장 높습니다. 선이 글자 아래에 있으면 낮은 음, 글자 위로 올라가면 높은 음입니다(교재 p.246과 같은 표기 방식). 색으로 표시한 음절이 음높이의 정점입니다.
     먼저 문장만 보여 주고 두 가지 뜻을 찾게 한 뒤, 두 읽기를 직접 발화해 들려주세요.
     음높이는 성조 언어와 비성조 언어 모두에서 중요하지만 작동 방식이 다르다는 교재의 결론으로 마무리합니다.
   </aside>
