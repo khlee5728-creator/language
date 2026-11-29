@@ -27,6 +27,8 @@
       font: italic 400 15px 'Lora'; color: var(--ed-muted); }
 
     /* 에디토리얼 헤어라인 표(기본 테마를 이기도록 .reveal table.ed-table) */
+    /* 정의 칸과 연습 문제 질문은 줄을 고르게 나눈다(낱말 하나만 다음 줄로 넘어가는 것 방지) */
+    .reveal .def, .mcq-q { text-wrap: balance; }
     .reveal table.ed-table { border-collapse: collapse; width: 100%; max-width: 660px; margin: 0; }
     .reveal table.ed-table th { font: 600 11px 'Space Grotesk'; letter-spacing: 0.2em; text-transform: uppercase; white-space: nowrap;
       color: var(--ed-muted); text-align: left; padding: 6px 18px 8px 0; background: none; border: 0; border-bottom: 1px solid var(--ed-ink); }
@@ -173,7 +175,7 @@
     <div class="def">Thousands of languages, but only hundreds of speech sounds, and a few dozen features.
       <span class="ko-supp" style="display:block; margin-top:8px;">언어는 수천 개지만 말소리는 수백 개, 자질은 수십 개뿐이다.</span></div>
     <div class="quote-stack">
-      <p>English nasalizes vowels only before nasal consonants; Portuguese puts them <b>anywhere</b>.</p>
+      <p>English nasalizes vowels only before nasal consonants;<br>Portuguese puts them anywhere.</p>
       <p>The [ŋ] of <i>song</i> cannot begin an English word, but it begins Vietnamese <i>Nguyen</i>.</p>
       <p>The silent <i>g</i> of <i>sign</i> returns in <i>signal</i>, the <i>n</i> of <i>autumn</i> in <i>autumnal</i>, the <i>b</i> of <i>bomb</i> in <i>bombard</i>: a <b>pattern</b>, not an exception.</p>
     </div>
@@ -240,7 +242,7 @@
       <span class="ko-supp" style="display:block; margin-top:8px;">음운 지식은 단어와 그 부분인 형태소(morpheme)의 발음을 정하며, 한 형태소가 맥락에 따라 다르게 발음되는 일이 많다.</span></div>
     <div class="quote-stack">
       <p>This variation is described with <b>phonological rules</b>, which speakers usually apply unconsciously.</p>
-      <p>The spelling misleads: the plural is written <i>s</i> or <i>es</i>, yet it is pronounced [z], [s] or [əz].</p>
+      <p>The spelling misleads: the plural is written <i>s</i> or <i>es</i>,<br>yet it is pronounced [z], [s] or [əz].</p>
     </div>
   </div>
   <aside class="notes">
@@ -297,13 +299,13 @@
 <!-- ══ 9 · Additional Examples of Allomorphs ══ -->
 <section data-kicker="CH.6 P.220" data-path="The Pronunciation of Morphemes">
   <h2 style="font-size:40px;">Additional Examples of Allomorphs</h2>
-  <p class="lead" style="font-size:18px; max-width:660px;">The regular past tense runs on the same track: basic form /d/, three surface allomorphs.
+  <p class="lead" style="font-size:18px; max-width:660px;">The regular past tense runs on the same track:<br>basic form /d/, three surface allomorphs.
     <span class="ko-supp" style="display:block;">규칙 과거시제도 같은 방식이다: 기저형은 /d/, 표면 이형태는 셋이다.</span></p>
   <table class="ed-table" style="margin-top:14px; max-width:none;">
     <tr><th>Allomorph</th><th>Environment</th><th>Example</th></tr>
-    <tr><td class="form">[d]</td><td>after voiced segments (other than [d])</td><td style="white-space:nowrap;"><i>begged</i> [bɛgd] · <i>played</i> [pled] <button class="say-btn mini" data-say="begged, played" data-lang="en-US">listen</button></td></tr>
-    <tr><td class="form">[t]</td><td>after voiceless segments (other than [t])</td><td style="white-space:nowrap;"><i>walked</i> [wɔkt] · <i>kissed</i> [kɪst] <button class="say-btn mini" data-say="walked, kissed" data-lang="en-US">listen</button></td></tr>
-    <tr><td class="form">[əd]</td><td>after a non-nasal alveolar stop [t] or [d]</td><td style="white-space:nowrap;"><i>wanted</i> [wɑntəd] · <i>raided</i> [redəd] <button class="say-btn mini" data-say="wanted, raided" data-lang="en-US">listen</button></td></tr>
+    <tr><td class="form">[d]</td><td>after voiced segments<br>(other than [d])</td><td style="white-space:nowrap;"><i>begged</i> [bɛgd] · <i>played</i> [pled] <button class="say-btn mini" data-say="begged, played" data-lang="en-US">listen</button></td></tr>
+    <tr><td class="form">[t]</td><td>after voiceless segments<br>(other than [t])</td><td style="white-space:nowrap;"><i>walked</i> [wɔkt] · <i>kissed</i> [kɪst] <button class="say-btn mini" data-say="walked, kissed" data-lang="en-US">listen</button></td></tr>
+    <tr><td class="form">[əd]</td><td>after a non-nasal alveolar stop<br>[t] or [d]</td><td style="white-space:nowrap;"><i>wanted</i> [wɑntəd] · <i>raided</i> [redəd] <button class="say-btn mini" data-say="wanted, raided" data-lang="en-US">listen</button></td></tr>
   </table>
   <p class="lead" style="font-size:16px; margin-top:16px;">The possessive and the third-person singular <em>&#8209;s</em> obey the very same rules as the plural: <em>ship's</em> [s], <em>woman's</em> [z], <em>judge's</em> [əz].
     <span class="ko-supp" style="display:block;">소유격과 3인칭 단수 -s도 복수와 똑같은 규칙을 따른다: ship's [s], woman's [z], judge's [əz].</span></p>
@@ -349,7 +351,7 @@
       <p>Slashes mark phonemes, /p/; brackets mark allophones, [pʰ] in <i>pit</i> and [p] in <i>spit</i>.</p>
     </div>
   </div>
-  <p class="lead" style="font-size:16px; margin-top:18px;">Phonological rules operate on phonemes to make explicit which allophone is pronounced where.
+  <p class="lead" style="font-size:16px; margin-top:18px;">Phonological rules apply to phonemes and state which allophone is pronounced where.
     <span class="ko-supp" style="display:block;">음운 규칙은 음소에 작용해, 어느 이음이 어디에서 발음되는지를 밝힌다.</span></p>
   <aside class="notes">
     음소는 '뜻을 가르는 심리적 범주', 이음은 그 물리적 실현입니다. /슬래시/와 [대괄호]의
@@ -428,7 +430,7 @@
     <tr><th>Allophone</th><th>Environment</th><th>Example</th></tr>
     <tr><td class="form">[tʰ]</td><td>initially in a stressed syllable</td><td style="white-space:nowrap;"><i>tick</i> [tʰɪk] <button class="say-btn mini" data-say="tick" data-lang="en-US">listen</button></td></tr>
     <tr><td class="form">[t]</td><td>directly before or after /s/</td><td style="white-space:nowrap;"><i>stick</i> [stɪk] · <i>blitz</i> [blɪts] <button class="say-btn mini" data-say="stick, blitz" data-lang="en-US">listen</button></td></tr>
-    <tr><td class="form">[ɾ]</td><td>between a stressed and an unstressed vowel</td><td style="white-space:nowrap;"><i>bitter</i> [bɪɾər] <button class="say-btn mini" data-say="bitter" data-lang="en-US">listen</button></td></tr>
+    <tr><td class="form">[ɾ]</td><td>between a stressed<br>and an unstressed vowel</td><td style="white-space:nowrap;"><i>bitter</i> [bɪɾər] <button class="say-btn mini" data-say="bitter" data-lang="en-US">listen</button></td></tr>
   </table>
   <p class="lead" style="font-size:16px; margin-top:16px;">Swap the allophones and the word stays the same: <em>bitter</em> said with [tʰ] is still <em>bitter</em>; it only sounds unnatural.
     <span style="font: italic 400 14px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, p.224)</span>
@@ -487,7 +489,7 @@
       <span class="ko-supp" style="display:block; margin-top:8px;">한 음소의 이음들은 상보적 분포(complementary distribution)를 이룬다: 하나가 나오는 환경에 다른 하나는 결코 나오지 않는다.</span></div>
     <div class="quote-stack">
       <p>Oral vowels appear before <b>oral</b> consonants and word-finally; nasal vowels appear before <b>nasal</b> consonants.</p>
-      <p>The choice is <b>rule-governed</b> and predictable, so it can never distinguish words.</p>
+      <p>The choice is <b>rule-governed</b> and predictable,<br>so it can never distinguish words.</p>
       <p>Writing works the same way: capital and lowercase letters (<b>allographs</b>) appear in complementary contexts.</p>
     </div>
   </div>
@@ -514,7 +516,7 @@
     <div class="quote-stack">
       <p>English [ŋ] never begins a word and [h] never ends one: they are in complementary distribution.</p>
       <p>Yet no one calls them one phoneme: they share <b>almost no features</b>.</p>
-      <p>So a phoneme is a set of sounds that are in complementary distribution <b>and</b> phonetically similar.</p>
+      <p>So a phoneme is a set of sounds that are in complementary distribution and phonetically similar.</p>
       <p>Speakers hear the allophones of one phoneme as the <b>same sound</b>: few notice that the vowels of <i>bead</i> and <i>bean</i> differ.</p>
     </div>
   </div>
@@ -539,7 +541,7 @@
         <div class="tr ko-supp" style="font-size:15.5px; margin-top:6px;">유성성(voicing)은 seal/zeal, feel/veal, cap/cab을 가르는 변별 자질이다.</div>
       </div>
       <hr class="hair">
-      <p class="lead" style="font-size:17px;">A minimal pair means the two sounds are <b>not</b> in complementary distribution: they contrast.
+      <p class="lead" style="font-size:17px;">A minimal pair means the two sounds are not in complementary distribution: they <b>contrast</b>.
     <span class="ko-supp" style="display:block;">최소대립쌍이 있다는 것은 두 소리가 상보적 분포가 아니라 서로 대립한다는 뜻이다.</span></p>
     </div>
   </div>
@@ -586,8 +588,8 @@
       <span class="ko-supp" style="display:block; margin-top:8px;">비변별적(nondistinctive)·잉여적·예측 가능은 규칙이 채워 넣는 자질 값을 가리키는 세 이름이다.</span></div>
     <div class="quote-stack">
       <p><b>Aspiration</b> on English voiceless stops is predictable from position.</p>
-      <p><b>Vowel nasality</b> in English is predictable before nasal consonants, but nasality is <b>distinctive</b> for English consonants (<i>met/net</i> must be learned).</p>
-      <p>Vowel nasality is <b>distinctive</b> in Portuguese and Akan: Akan [pam] "sew" vs. [pãm] "confederate".</p>
+      <p><b>Vowel nasality</b> in English is predictable before nasal consonants.<br>For consonants, nasality is <b>distinctive</b>: <i>met/net</i> must be learned.</p>
+      <p>Vowel nasality is <b>distinctive</b> in Portuguese and Akan.<br><span style="white-space:nowrap;">Akan [pam] "sew" vs. [pãm] "confederate"</span></p>
     </div>
   </div>
   <p class="lead" style="font-size:16px; margin-top:8px;">The same feature can be distinctive for one class of sounds and predictable for another.
@@ -683,10 +685,10 @@
   <div class="cols">
     <div class="def">A <b>natural class</b> is a group of sounds described by fewer features than any of its members alone.
       <span class="ko-supp" style="display:block; margin-top:8px;">자연 부류(natural class)는 구성원 하나하나를 기술할 때보다 더 적은 자질로 기술되는 소리 집합이다.</span></div>
-    <div class="quote-stack">
+    <div class="quote-stack" style="text-wrap:balance;">
       <p>/p, t, k, tʃ/ are the class <span style="white-space:nowrap;">[−voiced, −continuant]</span>; /p/ alone needs one feature more, [+labial].</p>
-      <p><i>Nasalize vowels before m, n, or ŋ</i> is a rule with a <b>phonetic reason</b>: the velum lowers early.</p>
-      <p><i>Nasalize vowels before p, i, or z</i> names a motley set with <b>no natural class</b>, so no such rule exists.</p>
+      <p><i>Nasalize vowels before m, n, or ŋ</i> is a rule with a <b style="white-space:nowrap;">phonetic reason</b>: the velum lowers early.</p>
+      <p><i>Nasalize vowels before p, i, or z</i> names a motley set with <b style="white-space:nowrap;">no natural class</b>, so no such rule exists.</p>
       <p>Phonological rules apply to natural classes, which is why segments are <b>bundles of features</b>.</p>
     </div>
   </div>
@@ -783,7 +785,7 @@
 <section data-kicker="CH.6 · PRACTICE 03">
   <div class="mcq" data-qid="w13-q3">
     <div class="mcq-q"><span class="qnum">Q3</span>Which pronunciation of the plural morpheme appears in <em>buses</em>?
-      <span style="font: italic 400 15px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, pp.217–220)</span></div>
+      <span style="display:block; font: italic 400 15px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, pp.217–220)</span></div>
     <div class="mcq-opts">
       <button class="mcq-opt"><span class="opt-key">A</span>[s]</button>
       <button class="mcq-opt"><span class="opt-key">B</span>[z]</button>
@@ -800,7 +802,7 @@
 <section data-kicker="CH.6 · PRACTICE 04">
   <div class="mcq" data-qid="w13-q4b">
     <div class="mcq-q"><span class="qnum">Q4</span>In Akan, [pam] "sew" and [pãm] "confederate" differ only in vowel nasality. In Akan, vowel nasality is:
-      <span style="font: italic 400 15px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, p.229)</span></div>
+      <span style="display:block; font: italic 400 15px 'Lora'; color: var(--ed-muted);">(cf. textbook Ch.6, p.229)</span></div>
     <div class="mcq-opts">
       <button class="mcq-opt" data-correct="true"><span class="opt-key">A</span>A distinctive (phonemic) feature</button>
       <button class="mcq-opt"><span class="opt-key">B</span>A predictable, nondistinctive feature</button>
@@ -820,10 +822,10 @@
   <h2>Summary</h2>
   <ol class="recap" style="max-width:680px;">
     <li>Phonology = the <b>mental sound system</b>, and its description</li>
-    <li>One morpheme, several <b>allomorphs</b>: plural [z s əz], past [d t əd], from /z/ and /d/</li>
+    <li>One morpheme, several <b>allomorphs</b>:<br>plural [z s əz] from /z/, past [d t əd] from /d/</li>
     <li><b>Phonemes</b> contrast; <b>allophones</b> are predictable variants</li>
-    <li><b>Minimal pairs</b> find phonemes; <b>complementary distribution</b> (+ similarity) finds allophones</li>
-    <li>Features carry <b>± values</b>; distinctive vs. predictable is <b>language-relative</b> (Thai aspiration)</li>
+    <li><b>Minimal pairs</b> find phonemes;<br><b>complementary distribution</b> (+ similarity) finds allophones</li>
+    <li>Features carry <b>± values</b>;<br>distinctive vs. predictable is <b>language-relative</b> (Thai aspiration)</li>
     <li>Rules target <b>natural classes</b>: sounds as bundles of features</li>
   </ol>
   <aside class="notes">
