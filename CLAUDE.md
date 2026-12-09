@@ -83,7 +83,7 @@
   W7: Cameron Morin "What do all languages have in common?"(TED-Ed지만 ted.com/talks에 있어 임베드 가능) · W6: Emma Bryce "Buffalo buffalo…"(TED-Ed 링크 전용) — 2026-10-05 추가.
   W13: Gina Cooke "Why is there a 'b' in doubt?"(TED-Ed지만 ted.com/talks에 있어 임베드) — 링크 전용·연습 문제 뒤에서 도입 절 뒤 5번으로 이동(2026-11-21, sign/signal 직후).
   W12: Julian Treasure TED 슬라이드는 사용자 결정으로 3D 조음 모형 임베드 슬라이드로 대체(2026-11-15, 모음 절 끝 13번) — W12는 TED 없음.
-  3D 조음 모형(별도 저장소 khlee5728-creator/vocal3d, 배포 주소 https://khlee5728-creator.github.io/vocal3d/): 임베드는 `data-src` iframe(해당 슬라이드에서만 로드) + `max-width:none`(Reveal의 iframe 95% 제한 해제) + 125% 크기를 0.8배로 축소(넓은 배치 유지) + 새 탭 버튼 + `video-print-note`.
+  3D 조음 모형(별도 저장소 khlee5728-creator/vocal3d, 배포 주소 https://khlee5728-creator.github.io/vocal3d/): 임베드는 `data-src` iframe(해당 슬라이드에서만 로드) + `max-width:none`(Reveal의 iframe 95% 제한 해제) + 125% 크기를 0.8배로 축소(넓은 배치 유지) + 새 탭 버튼 + `video-print-note`. 슬라이드 안에서 모형이 받는 창은 893×588(탭 배치)이라, 먼저 열 탭을 주소로 정한다: W12 13번은 `?tab=vowels`(2026-12-09).
 - 패턴: `embed.ted.com` iframe + "Watch with subtitles (EN·한국어) · ted.com ↗" 새 탭 버튼 + `video-print-note` + 발표자 노트에 수업 시청 추천 구간.
 - 임베드는 자막 제어 불가(파라미터 무시) — 자막 필요 시 ted.com 새 탭이 유일한 방법.
 - TED-Ed(유튜브 호스팅)는 임베드 차단(오류 153) — 링크 전용 슬라이드로만. 단, ted.com/talks에도 올라간 TED-Ed는 TED 자체 플레이어(hls.ted.com)로 재생돼 임베드 가능 — embed 페이지에 `<video>`가 있는지로 판별.
